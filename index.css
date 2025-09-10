@@ -1,0 +1,20 @@
+.nav-bar{
+    display: flex;
+    background-color: red;
+}
+
+.nav-item {
+    padding: 10px;
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    border: 1px solid red;
+    left: 10px;
+    padding: 20px;
+}
+
+.nav-bar:hover .sub-menu {
+    display: block;
+}
